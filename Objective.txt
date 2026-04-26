@@ -1,0 +1,16 @@
+Objective:
+To design a voting system using HTML, CSS, and JavaScript.
+
+Tools Used:
+HTML - for structure
+CSS - for styling
+JavaScript - for functionality
+
+Steps:
+1. Created HTML page with candidate details.
+2. Styled using CSS.
+3. Added JavaScript for voting functionality.
+4. Displayed results dynamically.
+
+Result:
+The voting system webpage was created successfully.
